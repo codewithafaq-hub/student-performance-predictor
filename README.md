@@ -90,6 +90,13 @@ Student-performance-predictor/
 ├── student_performance_model.pkl
 └── README.md
 ```
+## 🖥️ Application Preview
+
+![Student Performance Predictor](student-performance-predictor.png)
+
+
+
+
 
 ## 🎯 Project Objective
 
