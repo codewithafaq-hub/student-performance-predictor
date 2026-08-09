@@ -2,45 +2,79 @@
 
 An AI/ML web application that predicts whether a student is likely to pass or fail based on academic and lifestyle factors.
 
-## 🚀 Features
+## 🚀 Live Features
 
-- Student performance prediction
-- Study hours analysis
-- Attendance analysis
-- Previous marks consideration
-- Assignment score consideration
-- Sleep hours consideration
-- Logistic Regression machine learning model
-- Interactive Streamlit web interface
-- PASS / FAIL prediction
-- Data visualization
+* 📚 Study hours analysis
+* 📅 Attendance analysis
+* 📝 Previous marks analysis
+* 📋 Assignment score analysis
+* 😴 Sleep hours analysis
+* 🤖 Logistic Regression machine learning model
+* 🌐 Interactive Streamlit web application
+* 🎯 PASS / FAIL prediction
 
-## 🛠️ Technologies Used
+## 🛠️ Technologies
 
-- Python
-- Pandas
-- Scikit-learn
-- Matplotlib
-- Seaborn
-- Joblib
-- Streamlit
+* Python
+* Pandas
+* Scikit-learn
+* Matplotlib
+* Seaborn
+* Joblib
+* Streamlit
 
-## 📊 Machine Learning Model
+## 🧠 Machine Learning
 
 The project uses **Logistic Regression** for binary classification.
 
 ### Input Features
 
-1. Study Hours
-2. Attendance Percentage
-3. Previous Marks
-4. Assignment Score
-5. Sleep Hours
+| Feature          | Description             |
+| ---------------- | ----------------------- |
+| Study Hours      | Daily study hours       |
+| Attendance       | Attendance percentage   |
+| Previous Marks   | Previous academic marks |
+| Assignment Score | Assignment performance  |
+| Sleep Hours      | Daily sleep hours       |
 
-### Target
+### Prediction
 
-- `1` → Student Pass
-- `0` → Student May Fail
+* `1` → Student will pass
+* `0` → Student may fail
+
+## 📊 Project Workflow
+
+```text
+Student Data
+     ↓
+Data Analysis
+     ↓
+Data Visualization
+     ↓
+Feature Selection
+     ↓
+Logistic Regression
+     ↓
+Model Training
+     ↓
+Student Input
+     ↓
+PASS / FAIL Prediction
+```
+
+## ▶️ Run the Project
+
+Install the required libraries:
+
+```bash
+pip install pandas scikit-learn matplotlib seaborn joblib streamlit
+```
+
+Run the Streamlit application:
+
+```bash
+python -m streamlit run data/app.py
+```
 
 ## 📁 Project Structure
 
@@ -55,3 +89,14 @@ Student-performance-predictor/
 ├── model.py
 ├── student_performance_model.pkl
 └── README.md
+```
+
+## 🎯 Project Objective
+
+The objective of this project is to demonstrate the practical use of machine learning for predicting student academic performance using academic and lifestyle-related features.
+
+## 👨‍💻 Author
+
+**Afaq Ahmad**
+
+Computer Science Student
